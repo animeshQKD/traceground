@@ -147,12 +147,12 @@ Three of the false alarms have one cause, a rating said in stars ("4.3 stars") t
 
 ### Changed (repository, since 0.1.0)
 
-- The demo is online as a Hugging Face Space, https://huggingface.co/spaces/animesh1986/traceground, which
+- The demo is online as a Hugging Face Space, https://huggingface.co/spaces/animeshQKD/traceground, which
   installs traceground 0.1.0 from PyPI and is also an MCP server. On the Space, the page says that what is
   pasted is checked on Hugging Face's server (locally it still says nothing leaves the computer), and the
   report files for the download buttons are deleted after an hour.
 - The README links to a write-up on the Hugging Face blog, with real examples and the RAGTruth measurement:
-  https://huggingface.co/blog/animesh1986/traceground-what-a-model-free-check-catches-in-rea
+  https://huggingface.co/blog/animeshQKD/traceground-what-a-model-free-check-catches-in-rea
 - `space/mcp_check.py` finds the tool under the name Gradio gives it on a Space
   (`traceground_traceground_check`); it used to look only for `traceground_check` and failed there.
 

@@ -10,7 +10,7 @@ checks (thinking aloud, self-contradiction); `check_answer()`, `check_messages()
 Gradio demo that is also an MCP tool (`space/`). What it does not do is listed under Known limits below,
 and how often it is wrong under Measured.
 
-**Read the write-up** on Hugging Face: [what a model-free check catches in real AI answers](https://huggingface.co/blog/animesh1986/traceground-what-a-model-free-check-catches-in-rea),
+**Read the write-up** on Hugging Face: [what a model-free check catches in real AI answers](https://huggingface.co/blog/animeshQKD/traceground-what-a-model-free-check-catches-in-rea),
 with real errors from gpt-oss-120b and gpt-oss-20b, and the RAGTruth measurement.
 
 ## What it is for
@@ -249,10 +249,10 @@ Details, and how to rerun them, in
 
 ## Demo
 
-Try it online: **[huggingface.co/spaces/animesh1986/traceground](https://huggingface.co/spaces/animesh1986/traceground)**.
+Try it online: **[huggingface.co/spaces/animeshQKD/traceground](https://huggingface.co/spaces/animeshQKD/traceground)**.
 Paste an answer with its sources, its tool calls (or a whole chat), or both, and the page marks every finding
 on the answer, shows the evidence for each, and greys out the sentences it has nothing to check in. The same
-check is an MCP tool at https://animesh1986-traceground.hf.space/gradio_api/mcp/ (on the Space it is named
+check is an MCP tool at https://animeshqkd-traceground.hf.space/gradio_api/mcp/ (on the Space it is named
 `traceground_traceground_check`: Gradio puts the Space's name in front).
 
 The page is `space/app.py`, and it runs on your own computer too, with no API key. From a copy of this

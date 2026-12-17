@@ -4,7 +4,7 @@ not support.
     python space/app.py          # then open http://127.0.0.1:7860
 
 Uses no language model and no API key. The logic is in demo_logic.py. On Hugging Face Spaces it runs as
-https://huggingface.co/spaces/animesh1986/traceground.
+https://huggingface.co/spaces/animeshQKD/traceground.
 The same check is an API endpoint (traceground_check) and an MCP tool, at http://127.0.0.1:7860/gradio_api/mcp/
 (needs gradio[mcp]; see README.md)."""
 import gradio as gr

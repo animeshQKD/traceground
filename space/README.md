@@ -25,7 +25,7 @@ value or tool argument they do not support. No language model and no API key: th
 deterministic and takes milliseconds.
 
 The write-up, with real examples and the measurement: [what a model-free check catches in real AI
-answers](https://huggingface.co/blog/animesh1986/traceground-what-a-model-free-check-catches-in-rea).
+answers](https://huggingface.co/blog/animeshQKD/traceground-what-a-model-free-check-catches-in-rea).
 
 This page runs [traceground](https://github.com/animeshQKD/traceground) 0.2.0, installed from
 [PyPI](https://pypi.org/project/traceground/). It shows a verdict, the answer with each finding marked (and
@@ -49,12 +49,12 @@ bottom of the page) and for AI agents as an MCP tool. The tool takes the answer,
 or a whole chat, and the question, all as text, and returns the report as JSON. Its address (Streamable
 HTTP) is
 
-* on this Space: https://animesh1986-traceground.hf.space/gradio_api/mcp/, where the tool is named
+* on this Space: https://animeshqkd-traceground.hf.space/gradio_api/mcp/, where the tool is named
   `traceground_traceground_check` (Gradio puts the Space's name in front of every tool on a Space)
 * run locally: http://127.0.0.1:7860/gradio_api/mcp/, where it is named `traceground_check`
 
 `mcp_check.py` in the repository connects to either as an MCP client and checks two answers:
-`python space/mcp_check.py https://animesh1986-traceground.hf.space/gradio_api/mcp/`.
+`python space/mcp_check.py https://animeshqkd-traceground.hf.space/gradio_api/mcp/`.
 
 ## Run it locally
 

@@ -259,7 +259,7 @@ def test_privacy_text_depends_on_where_the_page_runs(monkeypatch):
     monkeypatch.delenv("SPACE_ID", raising=False)
     local = importlib.reload(D)
     assert "Nothing you paste leaves this computer." in local.ABOUT
-    monkeypatch.setenv("SPACE_ID", "animesh1986/traceground")
+    monkeypatch.setenv("SPACE_ID", "animeshQKD/traceground")
     space = importlib.reload(D)
     assert "Hugging Face server" in space.ABOUT and "leaves this computer" not in space.ABOUT
     monkeypatch.delenv("SPACE_ID")
